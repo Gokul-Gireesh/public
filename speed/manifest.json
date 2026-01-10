@@ -1,0 +1,74 @@
+{
+  "id": "speed",
+  "version": "0.0.0",
+  "name": "Speed by Goku",
+  "short_name": "Speed",
+  "description": "An Educational Application",
+  "categories": ["games", "education"],
+  "start_url": "./",
+  "display": "standalone",
+  "theme_color": "#000000",
+  "background_color": "#000000",
+  "related_applications": [
+    {
+      "platform": "webapp",
+      "url": "manifest.json"
+    }
+  ],
+  "shortcuts": [
+    {
+      "name": "Math",
+      "short_name": "Math",
+      "description": "Try Math",
+      "url": "./math",
+      "icons": [{ "src": "speed.png", "sizes": "192x192", "type": "image/png" }]
+    },
+    {
+      "name": "English",
+      "short_name": "English",
+      "description": "Try English",
+      "url": "./english",
+      "icons": [{ "src": "speed.png", "sizes": "192x192", "type": "image/png" }]
+    }
+  ],
+  "protocol_handlers": [
+    {
+      "protocol": "web+speed",
+      "url": "./%s"
+    },
+    {
+      "protocol": "web+app",
+      "url": "./%s"
+    }
+  ],
+  "launch_handler": {
+    "client_mode": "navigate-existing"
+  },
+  "share_target": {
+    "action": "share",
+    "method": "POST",
+    "enctype": "multipart/form-data",
+    "params": {
+      "text": "text",
+      "url": "url",
+      "files": [
+        {
+          "name": "file/data",
+          "accept": [".spd:data", ".spd"]
+        },
+        {
+          "name": "file/config",
+          "accept": [".spd:config"]
+        }
+      ]
+    }
+  },
+  "icons": [
+    {
+      "src": "speed.svg",
+      "sizes": "any",
+      "type": "image/svg+xml"
+    },
+    { "src": "speed.png", "sizes": "192x192 512x512", "type": "image/png" }
+  ]
+}
