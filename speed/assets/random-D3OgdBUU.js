@@ -1,0 +1,1 @@
+function a(t,r){return Math.floor(Math.random()*(r-t+1))+t}function l(t,r=t.length){const n=[...t];for(let o=0;o<r;o++){const e=a(o,n.length-1);[n[o],n[e]]=[n[e],n[o]]}return n.slice(0,r)}export{a,l as r};
